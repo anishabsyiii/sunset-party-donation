@@ -1,0 +1,19 @@
+{
+  "name": "sunset-party-donation",
+  "version": "1.0.0",
+  "description": "Donation alert system for Roblox game - SUNSET PARTY",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["roblox", "donation", "webhook", "saweria", "bagibagi"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
